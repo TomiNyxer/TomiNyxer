@@ -13,7 +13,7 @@
 
 <a href="https://github.com/TomiNyxer/Spicy-ORBIT"><img align="right" width="82" src="https://raw.githubusercontent.com/TomiNyxer/TomiNyxer/main/assets/spicy-orbit.png" alt="Spicy ORBIT"></a>
 
-## [Spicy ORBIT](https://github.com/TomiNyxer/Spicy-ORBIT)
+### [Spicy ORBIT](https://github.com/TomiNyxer/Spicy-ORBIT)
 
 **Start here for SPT 5.0.x with ORBIT 4.0.0-RC2.** Spicy ORBIT 1.0.0 RC2 is a pre-release. It builds on Live-Like with new routes, sniper positions and squad priorities.
 
@@ -25,7 +25,7 @@
 
 <a href="https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes"><img align="right" width="82" src="https://github.com/user-attachments/assets/dd46e05d-41b1-492b-813f-4f58e5b14a55" alt="Live-Like ORBIT"></a>
 
-## [Live-Like ORBIT](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes)
+### [Live-Like ORBIT](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes)
 
 **GitHub only.** The original preset for players keeping an existing Live-Like setup. Version 1.5.0 adds routes through the Factory offices and both main floors of Labs.
 
