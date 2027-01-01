@@ -11,7 +11,7 @@
   <img alt="GitHub stars" src="https://img.shields.io/github/stars/TomiNyxer?style=flat-square&color=ef771c">
 </p>
 
-<a href="https://github.com/TomiNyxer/Spicy-ORBIT"><img align="right" width="82" src="https://github.com/user-attachments/assets/76110f1a-a3d0-4098-814a-75d7024df599" alt="Spicy ORBIT"></a>
+<a href="https://github.com/TomiNyxer/Spicy-ORBIT"><img align="right" width="82" src="https://raw.githubusercontent.com/TomiNyxer/TomiNyxer/main/assets/spicy-orbit.png" alt="Spicy ORBIT"></a>
 
 ## [Spicy ORBIT](https://github.com/TomiNyxer/Spicy-ORBIT)
 
